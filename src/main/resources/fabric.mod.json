@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "diamondesp",
+  "version": "${version}",
+  "name": "Diamond ESP",
+  "description": "Elmas cevherlerini mavi kenarlikla duvarlarin arkasindan gosterir. Tus: J",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.diamondesp.DiamondEspClient"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.11", "fabric-api": "*" }
+}
